@@ -25,6 +25,7 @@ python code/ch5/interaction.py          # 표 5.7, 통제 기간의 프리미엄
 python code/ch5/share_panel.py          # 표 5.3, 표 5.8
 python code/ch5/cross_section_49.py     # 표 5.11
 python code/ch5/nigeria_parallel.py     # 표 5.10의 나이지리아(2022–2023년)
+python code/ch5/iran_venezuela.py       # 표 5.10의 이란, 본문의 베네수엘라
 python code/check_tables.py             # 저장된 자료로 표 일곱 개를 재계산
 python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 ```
@@ -52,6 +53,7 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | 표 5.2, 제5장 제5절 3 한국 예측 회귀 | code/ch5/korea.py |
 | 제5장 제5절 11 국내 거래소·P2P | code/ch5/domestic_venues.py |
 | 표 5.10의 나이지리아(188일) | code/ch5/nigeria_parallel.py |
+| 표 5.10의 이란(864일), 제5장 제5절 5의 베네수엘라 | code/ch5/iran_venezuela.py |
 | 표 5.11 | code/ch5/cross_section_49.py(자료 수집은 제5장_남은과제_Colab.ipynb) |
 | 표 4.1, 4.2, 5.1, 5.4–5.6, 5.10 재계산 | code/check_tables.py |
 | 그림 4.1, 4.2, 5.1, 5.2 | code/figures.py |
@@ -73,6 +75,8 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | data/ch5/volume/ | 16개 시장의 USDT·BTC·USDC 일별 시세와 거래량 | 바이낸스, Indodax, 업비트, 빗썸, 코인베이스 |
 | data/ch5/prices/ | 14개국 월별 물가, FRED의 OECD 물가 8개국, GDP, 유로·파운드 환율 | 세계은행, INDEC, IMF(DBnomics), FRED, ECB |
 | data/ch5/nairametrics_daily.csv | 나이지리아 병행환율 일별 보도값(2022-06-07~2023-06-22, 193일)과 기사에 적힌 전 거래일 값 | Nairametrics의 2022년·2023년 누적 기사 |
+| data/ch5/iran_daily.csv | 이란 USDT 시세(Wallex)와 자유시장 달러 환율(Bonbast, TGJU), 리알 | github.com/k1monfared/exchange_rate, github.com/kooroshkz/Dollar-Rial-Toman-Live-Price-Dataset |
+| data/ch5/venezuela_daily.csv, venezuela_cpi.csv | 베네수엘라 공식환율, 바이낸스 P2P 시세, 소비자물가지수 | github.com/vhurdaneta/trmnl-bcv-usdt, github.com/Chitty400/chitty-bcv-api |
 | data/ch5/cross/ | 통화별 USDT P2P 프리미엄(2026년 11–12월), 자본개방 지수, 물가 | usdt-premium-index(CC BY 4.0), Chinn–Ito, 세계은행 |
 | data/ch5/korea/ | 비트코인 달러 가격, 원/달러 환율, 업비트 일봉 3종 | FRED(CBBTCUSD, DEXKOUS), 업비트 |
 | data/ch5/domestic/ | 국내 거래소 3곳의 일별 시세·거래량, 공식환율, 물가, 바이낸스 현물 시세 | BtcTurk, Mercado Bitcoin, Bitkub, ECB, 야후, 블루리틱스, 세계은행, 바이낸스 |

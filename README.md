@@ -17,11 +17,13 @@ python code/ch3/prop4_three_level.py    # 명제 1·4, 표 3.4
 python code/ch3/numerical_example.py    # 표 3.3
 python code/ch4/market_structure.py     # 시장구조, 표 4.1, 4.3, P3
 python code/ch4/daily_regressions.py    # 제4장 일별 회귀 두 건
+python code/ch4/exchange_wallets.py     # 표 4.4
 python code/ch5/domestic_venues.py      # 제5장 국내 거래소와 P2P
 python code/ch5/korea.py                # 표 5.2와 한국 예측 회귀
 python code/ch5/trade_share.py          # 거래 비중
 python code/ch5/interaction.py          # 표 5.7, 통제 기간의 프리미엄 수준과 기울기
 python code/ch5/share_panel.py          # 표 5.3, 표 5.8
+python code/ch5/cross_section_49.py     # 표 5.11
 python code/check_tables.py             # 저장된 자료로 표 일곱 개를 재계산
 python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 ```
@@ -38,6 +40,7 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | 제3장 제5절 체인별 패널 | 제4장_재확인_Colab.ipynb |
 | 제4장 제5절 3·6의 일별 회귀 | code/ch4/daily_regressions.py |
 | 시장구조, 표 4.1 전체 변화·재흡수율, 4.3, P3 | code/ch4/market_structure.py |
+| 표 4.4 | code/ch4/exchange_wallets.py(자료 수집은 제5장_남은과제_Colab.ipynb) |
 | 표 4.2 | 제5장_재추정_Colab.ipynb |
 | 제4장 온체인·무작위화·시간별 회귀 | 제4장_재확인_Colab.ipynb |
 | 표 5.1, 5.5–5.7, 5.9, 5.10 | 제5장_재추정_Colab.ipynb |
@@ -47,6 +50,7 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | 표 5.3, 5.8 | code/ch5/share_panel.py(자료 수집은 제5장_물가자료_Colab.ipynb) |
 | 표 5.2, 제5장 제5절 3 한국 예측 회귀 | code/ch5/korea.py |
 | 제5장 제5절 11 국내 거래소·P2P | code/ch5/domestic_venues.py |
+| 표 5.11 | code/ch5/cross_section_49.py(자료 수집은 제5장_남은과제_Colab.ipynb) |
 | 표 4.1, 4.2, 5.1, 5.4–5.6, 5.10 재계산 | code/check_tables.py |
 | 그림 4.1, 4.2, 5.1, 5.2 | code/figures.py |
 
@@ -57,6 +61,7 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | data/ch4/supply_5coins.csv | USDT, USDC 등 5개 코인의 일별 유통량(수량과 달러 가치) | DefiLlama |
 | data/ch4/usdt_by_chain.csv.gz, usdc_by_chain.csv.gz | 체인별 일별 유통량 | DefiLlama |
 | data/ch4/mint_burn_logs.csv.gz | USDC의 발행·소각 기록 | Etherscan |
+| data/ch4/exchange/ | 이더리움 거래소 지갑 248개의 목록과 일별 USDT·USDC 잔고, 총발행량(115일) | 이더리움 온체인, 주소 라벨은 github.com/brianleect/etherscan-labels(2023년 10월 판) |
 | data/ch4/hourly.csv.gz, svb_15min.csv | 시간별·15분별 시세와 순매도 | 바이낸스, Bitstamp |
 | data/ch5/parallel_*.csv | 현지 USDT 시세, 공식·병행환율 | 바이낸스, 블루리틱스 등(노트북에 표시) |
 | data/ch5/daily_*.csv, panel_*.csv | 현지 USDT 프리미엄 일별·월별 패널 | 제5장_재추정 노트북이 만든 자료 |
@@ -65,6 +70,7 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | data/ch4/stablecoin_supply_16.csv | 스테이블코인 16종과 달러 연동 전체의 일별 유통량 | DefiLlama |
 | data/ch5/volume/ | 16개 시장의 USDT·BTC·USDC 일별 시세와 거래량 | 바이낸스, Indodax, 업비트, 빗썸, 코인베이스 |
 | data/ch5/prices/ | 14개국 월별 물가, FRED의 OECD 물가 8개국, GDP, 유로·파운드 환율 | 세계은행, INDEC, IMF(DBnomics), FRED, ECB |
+| data/ch5/cross/ | 통화별 USDT P2P 프리미엄(2026년 11–12월), 자본개방 지수, 물가 | usdt-premium-index(CC BY 4.0), Chinn–Ito, 세계은행 |
 | data/ch5/korea/ | 비트코인 달러 가격, 원/달러 환율, 업비트 일봉 3종 | FRED(CBBTCUSD, DEXKOUS), 업비트 |
 | data/ch5/domestic/ | 국내 거래소 3곳의 일별 시세·거래량, 공식환율, 물가, 바이낸스 현물 시세 | BtcTurk, Mercado Bitcoin, Bitkub, ECB, 야후, 블루리틱스, 세계은행, 바이낸스 |
 | data/base/ | 유통량·시장 일별 자료와 공시 사건 목록 | 저자의 GitHub 저장소 beingham/stablecoin |

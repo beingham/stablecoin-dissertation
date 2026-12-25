@@ -20,3 +20,6 @@ for a, z in (('2022-05-08', '2022-05-31'), ('2022-05-08', '2022-05-13'), ('2022-
     if (a, z) == ('2022-05-08', '2022-05-31'):
         u = v[[k for k in v.index if k not in set(w.key) and k != TREASURY and k != '0' * 40 and not k.startswith('EV_')]]
         print('  이름을 모르는 큰 주소 %d개 합계 %+.2f, 모두 거래소로 보면 거래소 밖 %+.2f' % (len(u), u.sum(), T - e.sum() - u.sum()))
+g = pd.read_csv(X/'exchange_daily.csv'); g = g[g.token == 'USDT'].set_index('date'); h = pd.read_csv(D/'usdt_by_chain.csv.gz', index_col=0)['Ethereum'] / 1e8
+for n, a, z in (('Terra', '2022-05-08', '2022-05-31'), ('BUSD', '2023-02-12', '2023-03-06'), ('SVB', '2023-03-09', '2023-03-31')):   # 표 4.4 주
+    x = (g.exch[z] - g.exch[a]) / 1e8; print('표 4.4 주, 이더리움 유통량(DefiLlama) 기준 %s: 전체 %+.1f, 거래소 %+.1f, 거래소 밖 %+.1f' % (n, h[z] - h[a], x, h[z] - h[a] - x))

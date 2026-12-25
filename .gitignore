@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+# 심사 전 원고, 결과, 재배포 조건을 확인하지 않은 원자료는 올리지 않는다
+data/
+results/
+figures/
+논문/
+발표자료/
+*.docx
+*.pdf
+*.pptx
+*.zip
+ch*_results/

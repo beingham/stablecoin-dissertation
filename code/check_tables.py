@@ -23,7 +23,7 @@ for lab, d, y, X in (('전체', P, 'premium_pct', ['infl']), ('튀르키예 제�
                      ('상호작용(물가, 물가×통제, 통제)', P, 'premium_pct', ['infl', 'x', 'cc']), ('아르헨티나 병행환율 대비', P, 'alt', ['infl']), ('BTC 프리미엄 통제', P, 'premium_pct', ['infl', 'btc_premium_pct'])):
     b, p, n = fe(d, y, X); print(f'  {lab}: 계수', b.round(3), 'p', p.round(4), 'N', n)
 print('\n표 5.10')
-for lab, f in (('아르헨티나 blue', 'ARS'), ('나이지리아 보도 병행환율', 'NGN'), ('우크라이나 PrivatBank', 'UAH')):
+for lab, f in (('아르헨티나 blue', 'ARS'), ('나이지리아 2021년 보도 환율(2022–2023년은 ch5/nigeria_parallel.py)', 'NGN'), ('우크라이나 PrivatBank', 'UAH')):
     x = pd.read_csv(f'{H}/data/ch5/parallel_{f}.csv', index_col=0); r = 100 * (x.close / x.par - 1)
     for k, g in x.groupby('cc'): print(f'  {lab}, {({1: "통제 기간", 0: "통제 밖", 2: "2021년 4–7월"})[k]}: {len(g)}개, 공식환율 대비 {100*(g.close/g.official-1).mean():+.1f}%, 병행환율 대비 {r[g.index].mean():+.1f}%({r[g.index].abs().mean():.1f}%)')
 

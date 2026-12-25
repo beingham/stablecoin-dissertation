@@ -19,6 +19,7 @@ python code/ch4/market_structure.py     # 시장구조, 표 4.1, 4.3, P3
 python code/ch4/daily_regressions.py    # 제4장 일별 회귀 두 건
 python code/ch4/exchange_wallets.py     # 표 4.4
 python code/ch4/exchange_tron.py        # 제4장 제5절 9의 트론
+python code/ch4/exchange_tron_terra.py  # 제4장 제5절 9의 트론(Terra 때)
 python code/ch5/domestic_venues.py      # 제5장 국내 거래소와 P2P
 python code/ch5/korea.py                # 표 5.2와 한국 예측 회귀
 python code/ch5/trade_share.py          # 거래 비중
@@ -45,6 +46,7 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | 시장구조, 표 4.1 전체 변화·재흡수율, 4.3, P3 | code/ch4/market_structure.py |
 | 표 4.4 | code/ch4/exchange_wallets.py(자료 수집은 제5장_남은과제_Colab.ipynb) |
 | 제4장 제5절 9의 트론 | code/ch4/exchange_tron.py(자료 수집은 제4장_트론거래소_Colab.ipynb) |
+| 제4장 제5절 9의 트론(Terra 때) | code/ch4/exchange_tron_terra.py(자료 수집은 제4장_트론_Terra_Colab.ipynb) |
 | 표 4.2 | 제5장_재추정_Colab.ipynb |
 | 제4장 온체인·무작위화·시간별 회귀 | 제4장_재확인_Colab.ipynb |
 | 표 5.1, 5.5–5.7, 5.9, 5.10 | 제5장_재추정_Colab.ipynb |
@@ -68,7 +70,8 @@ python code/figures.py                  # 그림 4개(한글 글꼴 필요)
 | data/ch4/usdt_by_chain.csv.gz, usdc_by_chain.csv.gz | 체인별 일별 유통량 | DefiLlama |
 | data/ch4/mint_burn_logs.csv.gz | USDC의 발행·소각 기록 | Etherscan |
 | data/ch4/exchange/ | 이더리움 거래소 지갑 248개의 목록과 일별 USDT·USDC 잔고, 총발행량(115일) | 이더리움 온체인, 주소 라벨은 github.com/brianleect/etherscan-labels(2023년 10월 판) |
-| data/ch4/exchange/tron_*.csv | 거래소 8곳의 트론 USDT 보유분과 트론의 USDT 유통량(2022-11~2023-12) | DefiLlama |
+| data/ch4/exchange/tron_exchange_usdt.csv, tron_usdt_total.csv | 거래소 8곳의 트론 USDT 보유분과 트론의 USDT 유통량(2022-11~2023-12) | DefiLlama |
+| data/ch4/exchange/tron_flows_*.csv, tron_wallets.csv | 트론 거래소 지갑과 크게 움직인 주소의 일별 USDT 순변화(2022년 5월, 2023년 3월)와 지갑 목록 | Google BigQuery 트론 공개 자료, 지갑은 Dune Spellbook과 DefiLlama 어댑터 |
 | data/ch4/hourly.csv.gz, svb_15min.csv | 시간별·15분별 시세와 순매도 | 바이낸스, Bitstamp |
 | data/ch5/parallel_*.csv | 현지 USDT 시세, 공식·병행환율 | 바이낸스, 블루리틱스 등(노트북에 표시) |
 | data/ch5/daily_*.csv, panel_*.csv | 현지 USDT 프리미엄 일별·월별 패널 | 제5장_재추정 노트북이 만든 자료 |
